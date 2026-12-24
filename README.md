@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for airline and commercial pilots. A flight-hours strip with total time, command time, aircraft types and simulator hours sits right under the header, followed by a licence and rating ledger, then roles with an operation line for each. Azure headings in a clean geometric sans over a classic serif body, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for airline and commercial pilots.
+
+## Keywords
+
+Altitude resume template, Altitude resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
